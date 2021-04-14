@@ -1,5 +1,7 @@
 Coins are the main item in the mod.
 
+Labelled as "Krowns" by default, but that can be changed if you want (with a resource pack or CraftTweaker)
+
 They come in multiple varieties, and can be assigned any value (but have a few defaults):
 
 ![](https://github.com/vizthex123/CoinCraft/blob/master/src/main/resources/assets/coincraft/textures/items/coppercoin.png)
